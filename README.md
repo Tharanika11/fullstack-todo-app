@@ -90,12 +90,6 @@ Once all containers are running, open your browser and go to:
 http://localhost:5173
 ```
 
-The backend API is available at:
-
-```
-http://localhost:4000/tasks
-```
-
 ---
 
 ## Stopping the Application
@@ -174,13 +168,11 @@ cd backend
 npm install
 npm test
 ```
-
-To run with a coverage report:
-
+### Frontend
 ```bash
-npm run test -- --coverage
-```
-
+cd frontend
+npm install
+npm test
 ---
 
 ## Local Development (without Docker)
